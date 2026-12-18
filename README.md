@@ -3,3 +3,5 @@
 - Qué me costó:
 - Qué sigue: repasar commit, rama, merge y pull request
 - ¿Lo puedo explicar? Sí / No
+
+## Vie 18/12
